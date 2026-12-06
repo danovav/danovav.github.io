@@ -447,3 +447,29 @@ footer {
   .opentype-notes .eyebrow,
   .opentype-notes .opentype-content { grid-column: 1; }
 }
+.buy-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 28px;
+  padding: 14px 26px;
+  border-radius: 4px;
+  background: var(--wine);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+
+.buy-button:hover {
+  background: var(--wine-dark);
+}
+
+.buy-button:focus-visible {
+  outline: 3px solid var(--wine-dark);
+  outline-offset: 4px;
+}
+
