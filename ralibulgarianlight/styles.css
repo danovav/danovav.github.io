@@ -473,3 +473,9 @@ footer {
   outline-offset: 4px;
 }
 
+.contact .buy-button {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  margin: 24px auto 0;
+}
